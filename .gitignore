@@ -1,0 +1,23 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables y credenciales privadas
+.env
+.env.*
+!.env.example
+backend/credentials.json
+backend/token.json
+credentials.json
+token.json
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Archivos del sistema y editores
+.vscode/
+.DS_Store
+Thumbs.db
